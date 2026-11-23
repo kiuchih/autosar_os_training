@@ -1,3 +1,0 @@
-ROM, 0x00000000, 1024
-RAM, 0xFEDE8000, 512
-MMAP, 0xFFC10020, ../../dio_tools/dio.bin
