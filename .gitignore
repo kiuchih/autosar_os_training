@@ -26,3 +26,7 @@ build.log
 athrill.stdout
 athrill.serial
 __pycache__/
+
+# CS+ build outputs
+DefaultBuild/
+品質記録情報*.txt
